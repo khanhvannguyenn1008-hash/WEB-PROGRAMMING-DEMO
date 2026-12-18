@@ -1,7 +1,7 @@
 # ReLoop
 
 A campus clothing-swap and secondhand website concept for university students.
-Final project for [course name], focused on the UN Sustainable Development Goals.
+Final project for Web Programming, focused on the UN Sustainable Development Goals.
 
 ## SDGs
 - **SDG 12** Responsible Consumption and Production
